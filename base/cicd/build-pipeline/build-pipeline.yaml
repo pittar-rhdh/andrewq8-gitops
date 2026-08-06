@@ -50,7 +50,7 @@ spec:
           - name: kind
             value: task
           - name: name
-            value: maven-1-23-0
+            value: maven-java-21
           - name: namespace
             value: openshift-pipelines
       params:
