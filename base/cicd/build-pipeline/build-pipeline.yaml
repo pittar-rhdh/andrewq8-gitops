@@ -54,14 +54,12 @@ spec:
           - name: namespace
             value: openshift-pipelines
       params:
-        - name: MAVEN_IMAGE
-          value: 'registry.redhat.io/ubi9/openjdk-21:latest'
         - name: GOALS
           value:
             - clean
             - package
         - name: JAVA_VERSION
-          value: "21"
+          value: '21'
         - name: CONTEXT_DIR
           value: .
         - name: MAVEN_MIRROR_URL
