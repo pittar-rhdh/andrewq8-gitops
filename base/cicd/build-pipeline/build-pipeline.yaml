@@ -60,6 +60,8 @@ spec:
           value:
             - clean
             - package
+        - name: JAVA_VERSION
+          value: "21"
         - name: CONTEXT_DIR
           value: .
         - name: MAVEN_MIRROR_URL
