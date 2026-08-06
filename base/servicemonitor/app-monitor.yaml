@@ -1,0 +1,14 @@
+apiVersion: monitoring.rhobs/v1
+kind: ServiceMonitor
+metadata:
+  name: andrewq8
+  labels:
+    metrics: workload-monitor
+spec:
+  endpoints:
+    - interval: 30s
+      path: /metrics
+      port: andrewq8
+  selector:
+    matchLabels:
+      metrics: workload-monitor

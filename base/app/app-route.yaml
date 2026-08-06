@@ -1,0 +1,22 @@
+apiVersion: route.openshift.io/v1
+kind: Route
+metadata:
+  labels:
+    app: andrewq8
+    app.openshift.io/runtime: quarkus
+    app.kubernetes.io/component: andrewq8
+    app.kubernetes.io/instance: andrewq8
+    app.kubernetes.io/part-of: andrewq8
+    backstage.io/kubernetes-id: andrewq8
+  name: andrewq8
+spec:
+  port:
+    targetPort: 8080-tcp
+  tls:
+    insecureEdgeTerminationPolicy: Redirect
+    termination: edge
+  to:
+    kind: Service
+    name: andrewq8
+    weight: 100
+  wildcardPolicy: None

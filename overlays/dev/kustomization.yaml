@@ -1,0 +1,11 @@
+namespace: andrewq8-dev
+
+resources:
+  - namespace.yaml
+  - ../../base/database
+  - ../../base/app
+
+images:
+  - name: andrewq8
+    newName: quay.io/pittar-rhdh/andrewq8
+    newTag: latest

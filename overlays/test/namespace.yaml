@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  annotations:
+    openshift.io/description: andrewq8 TEST
+    openshift.io/display-name: andrewq8 TEST
+  labels:
+    istio-discovery: enabled
+    argocd.argoproj.io/managed-by: openshift-gitops
+    backstage.io/kubernetes-id: andrewq8
+    monitoring.rhobs/stack: workload-monitoring
+  name: andrewq8-test

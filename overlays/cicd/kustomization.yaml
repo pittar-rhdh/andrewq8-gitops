@@ -1,0 +1,5 @@
+namespace: andrewq8-cicd
+
+resources:
+  - namespace.yaml
+  - ../../base/cicd
